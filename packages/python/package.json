@@ -1,0 +1,13 @@
+{
+  "name": "@modal-lab/python",
+  "version": "0.0.1",
+  "main": "api/server.py",
+  "scripts": {
+    "train": "python -m training.train",
+    "start": "uvicorn api.server:app --host 0.0.0.0 --port 8000",
+    "generate-data": "python -m training.data_generator",
+    "train-model": "python -m training.train_model",
+    "test": "echo \"No tests yet\"",
+    "lint": "echo \"No linting yet\""
+  }
+}

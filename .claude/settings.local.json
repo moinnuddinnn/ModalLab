@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc *)",
+      "Bash(python3 -c \"import sys; sys.path.insert\\(0, 'packages/python/src'\\); from proof_net import ProofNetTransformer, ProofNetConfig; print\\('Python imports OK'\\)\")"
+    ]
+  }
+}
